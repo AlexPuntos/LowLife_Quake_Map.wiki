@@ -46,6 +46,7 @@ Link to .WADs: https://www.quaddicted.com/files/wads/evil1quake1.zip // https://
 ![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/47752616-9b0f-498d-b864-264f39688f6a)
 ![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/d5d15361-4a4e-4ef9-90e4-ffb62653690d)
 ![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/6e15e550-f6b4-4827-b2dd-4af0d5f46779)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/e0d7cb73-c472-4bb7-a23e-d3019f4d59f5)
 
 
 ##
@@ -60,6 +61,10 @@ https://www.quaddicted.com/files/wads/fury.zip
 
 ![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/70228522-34d7-4a9d-8b26-c05b2a773e93) 
 ![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/9ff71666-69dd-4b80-962f-e5a126b733be)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/f61912a1-e30f-4a09-9c17-6d2779e1d43f)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/01221cfb-2752-49c3-a736-cf7ca9ba557b)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/b0b7c09e-f7a4-4f84-b7f6-663a04f6000e)
+
 
 
 
