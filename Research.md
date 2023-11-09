@@ -41,10 +41,15 @@ Link to .WAD: https://www.quaketastic.com/files/texture_wads/%23SoF_Raven.zip
 
 Link to .WADs: https://www.quaddicted.com/files/wads/evil1quake1.zip // https://www.quaddicted.com/files/wads/evil3quake1.zip
 ##
+
 **Fury**: A grim sci-fi/industrial texture detail pack. It includes the following:
 * Dark Industrial/Factory skyline (for skybox)
 * Green CTTV Screen monitors
 * Numerous crate/hazard warning textures
+
+Link to .WAD: 
+https://www.quaddicted.com/files/wads/fury.zip
+
 
 ### Real World Locations
 
