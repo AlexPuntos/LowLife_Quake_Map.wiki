@@ -1,4 +1,4 @@
-### .WAD Research
+# .WAD Research
 [INCLUDE LINKS TO .WAD FILES AND REFERENCE PICTURES]
 
 **KingPin_32**: 1920's / Art Deco collection. Contains a wealth of good assets, including:
@@ -93,7 +93,7 @@ https://www.quaddicted.com/files/wads/fury.zip
 ![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/b0b7c09e-f7a4-4f84-b7f6-663a04f6000e)
 
 
-<<<< --- <<<< --- <<<< ------ >>>> --- >>>> --- >>>>
+##
 
 
 ### Real World Locations
