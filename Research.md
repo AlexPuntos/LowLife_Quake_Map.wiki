@@ -23,7 +23,6 @@ Link to WAD: https://www.quaketastic.com/files/texture_wads/%23KingPin_32.zip
 * Underground tunnels
 * Wires and Pipes on walls/ceilings
 * Rust, peeling wallpaper, broken plaster\
-
 Link to WAD: https://www.quaketastic.com/files/texture_wads/%23SoF_Raven.zip
 
 
