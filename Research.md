@@ -50,6 +50,9 @@ Link to .WADs: https://www.quaddicted.com/files/wads/evil1quake1.zip // https://
 Link to .WAD: 
 https://www.quaddicted.com/files/wads/fury.zip
 
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/70228522-34d7-4a9d-8b26-c05b2a773e93)
+
+
 
 ### Real World Locations
 
