@@ -143,7 +143,6 @@ Claustrophobic residential interiors. An interesting gallery for combat encounte
 
 
 ## Reference Breakdown
-![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/87fc9308-b921-4a18-a315-2cdea5b6892f)
 ![disection](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/e0b4686b-b647-4660-8ca6-261174d0fa17)
 
 
