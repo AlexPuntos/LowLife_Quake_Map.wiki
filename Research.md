@@ -8,7 +8,7 @@
 * Car parts
 * Metal fencing / Grates
 
-Link to WAD: https://www.quaketastic.com/files/texture_wads/%23KingPin_32.zip
+Link to .WAD: https://www.quaketastic.com/files/texture_wads/%23KingPin_32.zip
 ##
 **SoF Raven**: Collection of .WAD files. Two files within, sof_iraq_met.wad and sof_subway.wad, include the following:
 1. SoF Iraq Met
@@ -24,11 +24,27 @@ Link to WAD: https://www.quaketastic.com/files/texture_wads/%23KingPin_32.zip
 * Wires and Pipes on walls/ceilings
 * Rust, peeling wallpaper, broken plaster
 
-Link to WAD: https://www.quaketastic.com/files/texture_wads/%23SoF_Raven.zip
+Link to .WAD: https://www.quaketastic.com/files/texture_wads/%23SoF_Raven.zip
 ##
 
-**Placeholder**
+**Evil Quake**: Series of .WAD files, mainly grimey, decaying buildings. Two files in specific include the following:
+1. Evil 1
+* Asphalt Roads
+* Broken ceramic tiling
+* Rusted / grimey walls, grates
+* Good .WAD for flooring use
 
+2. Evil 3
+* Rooftop Tiling
+* Sewer walls and tiling
+* A VENDING MACHINE (the main reason this is .WAD is being used)
+
+Link to .WADs: https://www.quaddicted.com/files/wads/evil1quake1.zip // https://www.quaddicted.com/files/wads/evil3quake1.zip
+##
+**Fury**: A grim sci-fi/industrial texture detail pack. It includes the following:
+* Dark Industrial/Factory skyline (for skybox)
+* Green CTTV Screen monitors
+* Numerous crate/hazard warning textures
 
 ### Real World Locations
 
