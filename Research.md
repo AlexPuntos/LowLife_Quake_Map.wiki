@@ -9,6 +9,16 @@
 * Metal fencing / Grates
 
 Link to .WAD: https://www.quaketastic.com/files/texture_wads/%23KingPin_32.zip
+
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/3d998fad-395d-44b6-a8fe-8518ef5dca17)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/da44b3b5-a4fc-411f-9cc8-1785c225fbb9)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/4a8fe026-0226-4fa8-9b83-7d9f7919dff6)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/d1450ca2-06e1-4933-b9f6-7d684b43bbf5)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/44d0a074-8957-4754-9cfb-9523cfe24873)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/cebfed5f-ec6e-4fb9-8de1-a3579cc6bc7c)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/ab416bbf-dd2a-456c-971d-ec4e1ede735c)
+
+
 ##
 **SoF Raven**: Collection of .WAD files. Two files within, sof_iraq_met.wad and sof_subway.wad, include the following:
 1. SoF Iraq Met
