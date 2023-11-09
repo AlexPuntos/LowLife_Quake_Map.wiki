@@ -40,6 +40,12 @@ Link to .WAD: https://www.quaketastic.com/files/texture_wads/%23SoF_Raven.zip
 * A VENDING MACHINE (the main reason this is .WAD is being used)
 
 Link to .WADs: https://www.quaddicted.com/files/wads/evil1quake1.zip // https://www.quaddicted.com/files/wads/evil3quake1.zip
+
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/e82964c0-fea6-45d4-befc-ca5adca61296)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/9648f855-cbe4-42a2-b24c-99eb530c258a)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/47752616-9b0f-498d-b864-264f39688f6a)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/d5d15361-4a4e-4ef9-90e4-ffb62653690d)
+
 ##
 
 **Fury**: A grim sci-fi/industrial texture detail pack. It includes the following:
@@ -50,7 +56,9 @@ Link to .WADs: https://www.quaddicted.com/files/wads/evil1quake1.zip // https://
 Link to .WAD: 
 https://www.quaddicted.com/files/wads/fury.zip
 
-![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/70228522-34d7-4a9d-8b26-c05b2a773e93)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/70228522-34d7-4a9d-8b26-c05b2a773e93) 
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/9ff71666-69dd-4b80-962f-e5a126b733be)
+
 
 
 
