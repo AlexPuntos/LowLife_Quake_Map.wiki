@@ -116,6 +116,12 @@ Efficient, imposing, dreary. Much of the residential buildings' architecture wil
 <img width="170" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/54368fc7-7083-4a8f-84ec-bf397d57cb22">
 <img width="215" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/fbae8049-4374-43cf-a0ab-3dbf95cdc8a3">
 
+5. New York -- Times Square and Tyrone Park 
+High-tech advertisements disconnected from the plight of the people it affects, contrasted with graffiti and lived-in areas. Plastered over the buildings of the residential area, signs will illuminate the smoggy night sky; meanwhile, down below, graffiti will line the streets and alleyways.
+<img width="236" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/cdf02104-2b23-4d59-b367-51e38591b2a4">
+<img width="170" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/d6b94cca-d728-4aae-94c5-a544610502bc">
+
+
 
 ## Game Research
 
