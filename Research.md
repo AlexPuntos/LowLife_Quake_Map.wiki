@@ -45,6 +45,8 @@ Link to .WADs: https://www.quaddicted.com/files/wads/evil1quake1.zip // https://
 ![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/9648f855-cbe4-42a2-b24c-99eb530c258a)
 ![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/47752616-9b0f-498d-b864-264f39688f6a)
 ![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/d5d15361-4a4e-4ef9-90e4-ffb62653690d)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/6e15e550-f6b4-4827-b2dd-4af0d5f46779)
+
 
 ##
 
