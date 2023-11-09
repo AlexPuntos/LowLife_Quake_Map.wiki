@@ -35,6 +35,14 @@ Link to .WAD: https://www.quaketastic.com/files/texture_wads/%23KingPin_32.zip
 * Rust, peeling wallpaper, broken plaster
 
 Link to .WAD: https://www.quaketastic.com/files/texture_wads/%23SoF_Raven.zip
+
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/1aa5d409-fa1c-44e9-9c5a-852f2a9ad2e8)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/a8b4315e-ba29-4204-8ac0-b3686f5c8508)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/0b9c4b54-5a00-48c0-ae2f-b3121d852e35)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/f5d91c22-f16e-4aa1-aa3a-ce1689eb11f5)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/70dc24cb-b8bb-49b4-b603-7833b95e8490)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/5d24a540-9e85-4b3f-854f-3227541628d5)
+
 ##
 
 **Evil Quake**: Series of .WAD files, mainly grimey, decaying buildings. Two files in specific include the following:
