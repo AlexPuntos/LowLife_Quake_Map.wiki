@@ -97,6 +97,18 @@ https://www.quaddicted.com/files/wads/fury.zip
 
 
 ## Real World Locations
+1. **ECVB Centrales Electriques power plant**
+An abandoned power plant ripe for urban exploring. Shows a facility in decay, yet still standing and suitable for "function". [MAP NAME] will include similar industrial areas. 
+<img width="422" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/3b99e2d6-650d-4fa0-b924-9c0cbcc31090">
+
+2. **Hong Kong Back Alleys**
+Crowded, claustrophobic alleyways in the megacity of Hong Kong. [MAP NAME] will be prominently set in a megacity, including a residential area. These types of images capture the feeling of being in a neglected, densely populated residential district.
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/8d773f42-9f96-4add-8bf4-ab1f3ff41af2)
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/d6084b68-7b09-4171-97d1-77bc5f52a8ed)
+
+3. **Abandoned Steel Plant** (Bethlehem, PA?)
+Rust, metal, and towering industrial structures. Perfect for the industrial district, which has begun merging with residential buildings due to failing, unregulated city planning and industrialization. 
+![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/df164d01-d441-440b-95f4-3b674cdafbd4)
 
 
 
