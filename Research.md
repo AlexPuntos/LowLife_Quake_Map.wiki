@@ -103,13 +103,18 @@ An abandoned power plant ripe for urban exploring. Shows a facility in decay, ye
 
 2. **Hong Kong Back Alleys**
 Crowded, claustrophobic alleyways in the megacity of Hong Kong. [MAP NAME] will be prominently set in a megacity, including a residential area. These types of images capture the feeling of being in a neglected, densely populated residential district.
-![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/8d773f42-9f96-4add-8bf4-ab1f3ff41af2)
-![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/d6084b68-7b09-4171-97d1-77bc5f52a8ed)
+<img width="227" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/d1c3405c-d9ee-4e26-95f9-a3434370d73b">
+<img width="177" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/4dcdb66f-44ff-4006-b92a-f78483a48a4a">
+
 
 3. **Abandoned Steel Plant** (Bethlehem, PA?)
 Rust, metal, and towering industrial structures. Perfect for the industrial district, which has begun merging with residential buildings due to failing, unregulated city planning and industrialization. 
-![image](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/df164d01-d441-440b-95f4-3b674cdafbd4)
+<img width="251" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/7fd7c3ba-55c2-49a7-b2fd-197fab308e31">
 
+4. **Brutalist structures** (Chernobyl / Queen Margret Union, Glasgow)
+Efficient, imposing, dreary. Much of the residential buildings' architecture will be influenced by brutalist styles... a vapid husk in which people are stuffed within. Of course, also marred by the common lack of care for lower-class citizens of the megacity. Brutalism is one of the defining aspcts of Cyberpunk architecture.
+<img width="170" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/54368fc7-7083-4a8f-84ec-bf397d57cb22">
+<img width="215" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/fbae8049-4374-43cf-a0ab-3dbf95cdc8a3">
 
 
 ## Game Research
