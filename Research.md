@@ -121,9 +121,25 @@ High-tech advertisements disconnected from the plight of the people it affects, 
 <img width="236" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/cdf02104-2b23-4d59-b367-51e38591b2a4">
 <img width="170" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/d6b94cca-d728-4aae-94c5-a544610502bc">
 
-
+##
 
 ## Game Research
+1. Cyberpunk 2077
+In the title. "High tech, low life." The conflict between neon signs and advertisements with the trash, run-down buildigns they're haphazardly placed upon.
+<img width="383" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/84526ca5-2689-4f3f-ac23-d198557483ad">
+<img width="460" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/21751539-e751-4094-8d03-52ff8371fdd0">
+
+2. Ruiner
+Another cyberpunk game. The residential areas are within close proximity of the factory section of the game. Some pipes and industrial imagery bleeds over into the residential hub as a result. [MAP NAME] will increase this aspect tenfold.
+<img width="361" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/2bcfaeef-4f7e-4ac9-83a7-69feb1ba0c11">
+<img width="382" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/84a34ef1-8049-407a-af7d-1a4a385c5534">
+
+3. Cry of Fear
+Claustrophobic residential interiors. An interesting gallery for combat encounters. There is some traversal between floors/rooms/balconies through connected scaffolding which fits into [MAP NAME]'s industrial theme as well. 
+<img width="227" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/ca96aa94-7af7-4516-9760-d23c617f3b09">
+<img width="340" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/40ce7ae3-1616-4392-95c2-cf682dbef8db">
+<img width="165" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/c4307e43-f4d8-4130-aa48-3cb7a16e3d46">
+<img width="260" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/a1b2a5eb-ef39-41b1-af71-1277d67d655b">
 
 
 
