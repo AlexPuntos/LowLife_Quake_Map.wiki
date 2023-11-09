@@ -6,7 +6,7 @@
 * Graffiti walls
 * Signs and posters (shops, lettering, hazards)
 * Car parts
-* Metal fencing / Grates\
+* Metal fencing / Grates
 
 Link to WAD: https://www.quaketastic.com/files/texture_wads/%23KingPin_32.zip
 ##
@@ -22,9 +22,12 @@ Link to WAD: https://www.quaketastic.com/files/texture_wads/%23KingPin_32.zip
 * Ceramic tiling
 * Underground tunnels
 * Wires and Pipes on walls/ceilings
-* Rust, peeling wallpaper, broken plaster\
-Link to WAD: https://www.quaketastic.com/files/texture_wads/%23SoF_Raven.zip
+* Rust, peeling wallpaper, broken plaster
 
+Link to WAD: https://www.quaketastic.com/files/texture_wads/%23SoF_Raven.zip
+##
+
+**Placeholder**
 
 
 ### Real World Locations
