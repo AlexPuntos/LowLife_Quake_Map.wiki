@@ -140,12 +140,12 @@ Claustrophobic residential interiors. An interesting gallery for combat encounte
 <img width="165" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/c4307e43-f4d8-4130-aa48-3cb7a16e3d46">
 <img width="260" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/a1b2a5eb-ef39-41b1-af71-1277d67d655b">
 
-
+***
 
 ## Reference Breakdown
 ![disection](https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/e0b4686b-b647-4660-8ca6-261174d0fa17)
 
-
+***
 
 ## Moodboard
 
