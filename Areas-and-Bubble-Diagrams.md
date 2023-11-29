@@ -33,4 +33,6 @@ Locked off to most others, the Employees Only areas of the apartment are reserve
 ***
 
 ### Bubble Diagram
-<img width="305" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/060d6d04-984a-4f31-9c99-5903fba1d183">
+<img width="359" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/73571e70-c982-4719-bd3d-b58aa74ed511">
+<img width="393" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/56cc8897-c6eb-427f-ab05-4b97b8cf1409">
+<img width="393" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/3f3102e6-a4c3-4fac-aa8a-cd60c0eef5d6">
