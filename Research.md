@@ -120,7 +120,7 @@ High-tech advertisements disconnected from the plight of the people it affects, 
 <img width="236" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/cdf02104-2b23-4d59-b367-51e38591b2a4">
 <img width="170" alt="image" src="https://github.com/AlexPuntos/SinglePlayerQuakeMap/assets/116763279/d6b94cca-d728-4aae-94c5-a544610502bc">
 
-##
+***
 
 ## Game Research
 1. Cyberpunk 2077
