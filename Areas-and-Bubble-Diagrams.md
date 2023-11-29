@@ -30,5 +30,7 @@ Locked off to most others, the Employees Only areas of the apartment are reserve
 * **Apartment Offices (Employee's Only**)**: Wider rooms. Two Stories. Complex encounter -- Grunts, Rottweilers, Ogres. Leads to Boss's office.
 * **Boss's office**: Single enemy -- (Enforcer). Easy, satisfying execution. Leads into maintenance tunnel and into industrial area.
 
+***
+
 ### Bubble Diagram
 [INCLUDE IMAGE OF BUBBLE DIAGRAM]
