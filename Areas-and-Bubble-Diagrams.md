@@ -19,7 +19,16 @@ Locked off to most others, the Employees Only areas of the apartment are reserve
 ***
 
 ### Gameplay
-[EXPLAIN THE GAMEPLAY PURPOSE OF EACH AREA]
+* **Subway platform**: Introduction. Safe area.
+* **Subway hallway/exit**: Tutorial (Grunt). Single enemy.
+* **Street**: Several combat encounters. Tutorial (Rottweiler). Mix with Grunts to introduce common dynamic. Open area, lots of room to navigate
+* **Alleyway**: Tutorial (Ogre). Verticality with balconies and fire escapes. Light platforming (optional). Several combat encounters with Grunts, Ogres, and Rottweilers. 
+* **Industrial Construction**: Light platforming. Entrance into Apartment.
+* **Hallways**: Tight corridor encounters. Grunts / Rottweilers. Leads into individual rooms. Player finds door to Apartment Offices early on.
+* **Rooms**: Hold health and items. Individual enemies lie in wait to ambush the player. Quick, claustrophobic encounters. One room has key to offices.
+* **Stairwell**: Vertical encounter. Ogre and Rottweilers. 
+* **Apartment Offices (Employee's Only**)**: Wider rooms. Two Stories. Complex encounter -- Grunts, Rottweilers, Ogres. Leads to Boss's office.
+* **Boss's office**: Single enemy -- (Enforcer). Easy, satisfying execution. Leads into maintenance tunnel and into industrial area.
 
 ### Bubble Diagram
 [INCLUDE IMAGE OF BUBBLE DIAGRAM]
