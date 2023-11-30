@@ -9,3 +9,10 @@
 4. Player exits the office. North/South scripted doors open to reveal Ogres and Enforcers. West scripted door blows open to reveal enforcer and dog strike team. Player eliminates ambush and escapes out the maintenance tunnel. 
 
 ***
+
+# First Street Encounter
+
+<img width="558" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/20f1c18c-6966-4036-8f11-4e89fe3d1407">
+
+### Walkthrough 
+1. Placeholder
