@@ -1,3 +1,10 @@
+## Bubble Diagrams
+<img width="359" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/73571e70-c982-4719-bd3d-b58aa74ed511">
+<img width="393" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/56cc8897-c6eb-427f-ab05-4b97b8cf1409">
+<img width="393" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/3f3102e6-a4c3-4fac-aa8a-cd60c0eef5d6">
+
+***
+
 ### Narrative
 **_Setup_**: The player is a professional hitman (AKA Edgerunner) sent to eliminate a local gang/militia from a "bad area" of a megacity. They must enter discreetly so as not to arouse immediate suspicion, then siege the gang's base of operations. The contract is not complete until the boss is dead. 
 
@@ -29,10 +36,3 @@ Locked off to most others, the Employees Only areas of the apartment are reserve
 * **Stairwell**: Vertical encounter. Ogre and Rottweilers. 
 * **Apartment Offices (Employee's Only**)**: Wider rooms. Two Stories. Complex encounter -- Grunts, Rottweilers, Ogres. Leads to Boss's office.
 * **Boss's office**: Single enemy -- (Enforcer). Easy, satisfying execution. Leads into maintenance tunnel and into industrial area.
-
-***
-
-### Bubble Diagram
-<img width="359" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/73571e70-c982-4719-bd3d-b58aa74ed511">
-<img width="393" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/56cc8897-c6eb-427f-ab05-4b97b8cf1409">
-<img width="393" alt="image" src="https://github.com/AlexPuntos/HighTech-LowLife_Quake_Map/assets/116763279/3f3102e6-a4c3-4fac-aa8a-cd60c0eef5d6">
