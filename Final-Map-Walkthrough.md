@@ -1,5 +1,5 @@
 # Walkthrough Video
-[INSERT VIDEO HERE]
+[![Low Life -- Release Version Walkthrough](https://markdown-videos-api.jorgenkh.no/url?url=https%3A%2F%2Fyoutu.be%2FI1MujGaWABo%3Fsi%3DgcYGYIniPil6AutA)](https://youtu.be/I1MujGaWABo?si=gcYGYIniPil6AutA)
 
 ***
 
