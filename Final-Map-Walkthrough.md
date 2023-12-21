@@ -1,0 +1,7 @@
+# Walkthrough Video
+[INSERT VIDEO HERE]
+
+***
+
+# Screenshots
+[INSERT SCREENSHOT + DESCRIPTIONS HERE]
