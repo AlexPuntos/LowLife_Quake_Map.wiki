@@ -1,1 +1,1 @@
-Welcome to the SinglePlayerQuakeMap wiki!
+Welcome to the Low Life wiki!
